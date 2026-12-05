@@ -1,6 +1,9 @@
 <h3 align="center">
   Welcome to Ahmed M. Ezzeldeen's Profile!
-  Check out [my website](https://ahmed3zzeldeen.vercel.app/)
+  <p align="center">
+    Check out 
+    <a href="https://ahmed3zzeldeen.vercel.app/">my website!</a>
+  </p>
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
 </h3>
 
