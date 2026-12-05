@@ -12,6 +12,8 @@ jobs:
       contents: write
     steps:
       - uses: anmol098/waka-readme-stats@master
+        env:
+          INPUT_GH_USER: ${{ github.repository_owner }}
         with:
           WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
