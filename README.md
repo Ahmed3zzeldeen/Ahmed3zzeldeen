@@ -9,7 +9,7 @@
 
 <!-- Typing SVG by DenverCoder1 - https://github.com/DenverCoder1/readme-typing-svg -->
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com/?lines=I'm%20Junior%20Software%20Engineer%20👨‍💻;I'm%20Full-Stack%20Web%20Developer;Always%20learning%20new%20things&font=Fira%20Code&center=true&width=440&height=45&color=2196f3&vCenter=true&size=24"></a>
+  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com/?lines=I'm%20Software%20Engineer%20👨‍💻;I'm%20Full-Stack%20Web%20Developer;Always%20learning%20new%20things&font=Fira%20Code&center=true&width=440&height=45&color=2196f3&vCenter=true&size=24"></a>
 </p>
 
 <div align="center">
@@ -34,7 +34,7 @@
       <li>👨‍💻 &nbsp; I’m a Junior Software Engineer</li>
       <li>👀 &nbsp; I’m interested in UI/UX design, and clean code practices.</li>
       <li>💼 &nbsp; Leading a dev team for a community platform, building projects that impact users.</li>
-      <li>💬 &nbsp; Ask me about #Javascript #ReactJS #Java</li>
+      <li>💬 &nbsp; Ask me about #Javascript #ReactJS</li>
     </ul>
 </div>
 
