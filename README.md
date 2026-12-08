@@ -31,7 +31,7 @@
     </p>
     <ul style="font-size:16px">
       <li>🌱 &nbsp; Currently diving deeper into web performance optimization</li>
-      <li>👨‍💻 &nbsp; I’m a CS student</li>
+      <li>👨‍💻 &nbsp; I’m a Junior Software Engineer</li>
       <li>👀 &nbsp; I’m interested in UI/UX design, and clean code practices.</li>
       <li>💼 &nbsp; Leading a dev team for a community platform, building projects that impact users.</li>
       <li>💬 &nbsp; Ask me about #Javascript #ReactJS #Java</li>
