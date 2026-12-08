@@ -9,7 +9,7 @@
 
 <!-- Typing SVG by DenverCoder1 - https://github.com/DenverCoder1/readme-typing-svg -->
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com/?lines=I'm%20Junior%20Software%20Engineer%20👨‍💻;I'm%20Front-End%20developer;Always%20learning%20new%20things&font=Fira%20Code&center=true&width=440&height=45&color=2196f3&vCenter=true&size=24"></a>
+  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com/?lines=I'm%20Junior%20Software%20Engineer%20👨‍💻;I'm%20Full-Stack%20Web%20Developer;Always%20learning%20new%20things&font=Fira%20Code&center=true&width=440&height=45&color=2196f3&vCenter=true&size=24"></a>
 </p>
 
 <div align="center">
@@ -24,7 +24,7 @@
 <div>
      <p>
         Hi, I'm Ahmed M. Ezzeldeen.<br>
-        full-stack web Developer 🧑‍💻 with 3+ years of experience building responsive, user-friendly websites 🌐<br>
+        full-stack web Developer 🧑‍💻 with 2+ years of experience building responsive, user-friendly websites 🌐<br>
         I'm passionate about making the world a better place by finding space between code and UI design 🎨 <br>
         I love learning about the latest technologies 🚀 and finding out how to improve my craft 🛠️.<br> 
         I'm detail-oriented and focused 🤏 When I am not in front of a computer 💻️ <br> I like playing chess ♟️ or drinking ice coffee and relaxing ☕️ .
